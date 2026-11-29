@@ -1,25 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://sitemaps.org">
+<urlset xmlns="http://sitemaps.org/schemas/sitemap/0.9">
     <url>
-        <loc>https://github.io</loc>
+        <loc>https://bgfreeirc.github.io/</loc>
         <lastmod>2026-11-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>1.00</priority>
     </url>
     <url>
-        <loc>https://github.iohistory.html</loc>
+        <loc>https://bgfreeirc.github.iohistory.html/</loc>
         <lastmod>2026-11-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.80</priority>
     </url>
     <url>
-        <loc>https://github.iotao.html</loc>
+        <loc>https://bgfreeirc.github.iotao.html/</loc>
         <lastmod>2026-11-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.90</priority>
     </url>
     <url>
-        <loc>https://github.ioCredits.html</loc>
+        <loc>https://bgfreeirc.github.ioCredits.html/</loc>
         <lastmod>2026-11-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
