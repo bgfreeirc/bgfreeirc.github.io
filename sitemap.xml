@@ -7,19 +7,19 @@
         <priority>1.00</priority>
     </url>
     <url>
-        <loc>https://bgfreeirc.github.iohistory.html/</loc>
+        <loc>https://bgfreeirc.github.io/history.html</loc>
         <lastmod>2026-11-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.80</priority>
     </url>
     <url>
-        <loc>https://bgfreeirc.github.iotao.html/</loc>
+        <loc>https://bgfreeirc.github.io/tao.html</loc>
         <lastmod>2026-11-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.90</priority>
     </url>
     <url>
-        <loc>https://bgfreeirc.github.ioCredits.html/</loc>
+        <loc>https://bgfreeirc.github.io/Credits.html</loc>
         <lastmod>2026-11-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
