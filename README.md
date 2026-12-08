@@ -18,7 +18,9 @@
 
 ## 🖥️ Официален дигитален архив
 
-🌐 **https://bgfreeirc.github.io/**
+Официален уебсайт на проекта: https://www.bgfree.net/
+
+🌐 Гит Хъб огледало **https://bgfreeirc.github.io/**
 
 ## 🧭 Защо съществува този проект?
 
